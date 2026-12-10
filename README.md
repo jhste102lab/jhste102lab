@@ -2,9 +2,7 @@
 
 # Jeonghoon
 
-<a href="mailto:jh421jh@naver.com"><img src="https://img.shields.io/badge/Email-jh421jh%40naver.com-333?style=flat-square" alt="Email jh421jh@naver.com" /></a>
-
-<br />
+<a href="mailto:jh421jh@naver.com"><img src="https://img.shields.io/badge/Email-jh421jh%40naver.com-333?style=flat-square" alt="Email jh421jh@naver.com" align="middle" /></a>
 
 **Tools I've used**
 
