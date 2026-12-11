@@ -43,7 +43,7 @@
     </td>
     <td width="50%" valign="top">
       <b><a href="https://github.com/jhste102lab/epub-forge">epub-forge</a></b><br />
-      Converts manuscripts to EPUB entirely in the browser<br /><br />
+      Converts manuscripts to EPUB in the browser, redesigned for desktop and mobile<br /><br />
       <a href="https://jhste102lab.github.io/epub-forge/"><img src="https://img.shields.io/badge/Open-epub--forge-1f47a6?style=flat-square" alt="Open epub-forge" /></a>
     </td>
   </tr>
